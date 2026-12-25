@@ -180,7 +180,7 @@ namespace ApiDoctor.Validation.MultipartMime
         }
 
         /// <summary>
-        /// Convert this MessagePart into a wire-format MIME message part, combinding headers + Body
+        /// Convert this MessagePart into a wire-format MIME message part, combining headers + Body
         /// </summary>
         /// <returns></returns>
         public override string ToString()

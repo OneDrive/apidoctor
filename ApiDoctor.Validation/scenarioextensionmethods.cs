@@ -115,7 +115,7 @@ namespace ApiDoctor.Validation
 
 
             // Possible states
-            //   1. expectedValues is an Array, but actualValue is a value type. ==> actualValue must match a value the expected values array
+            //   1. expectedValues is an Array, but actualValue is a value type. ==> actualValue must match a value in the expected values array
             //   2. expectedValues is an Array, and actualValue is an array ==> Arrays must match
             //   3. expectedValues is a value, and actualValue is a value. ==> Values must match
             //   4. expectedValues is a value, and actualValue is an array ==> Error

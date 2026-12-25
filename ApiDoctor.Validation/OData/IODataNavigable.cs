@@ -32,7 +32,7 @@ namespace ApiDoctor.Validation.OData
     public interface IODataNavigable
     {
         /// <summary>
-        /// Returns the next target pasted on the value of a component of the URI
+        /// Returns the next target based on the value of a component of the URI
         /// </summary>
         IODataNavigable NavigateByUriComponent(string component, EntityFramework edmx, IssueLogger logger, bool isLastSegment);
 
